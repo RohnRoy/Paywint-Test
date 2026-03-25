@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Testing / coverage
+htmlcov/
+.coverage
+.coverage.*
+coverage/
+.pytest_cache/
+
+# Type checking
+.mypy_cache/
+
+# Virtual environments
+.venv
+venv/
+env/
+env3.*
+
+# IDE specific files
+.idea/
+.vscode/
+*.swp # vim temporary files
+*.swo
+
+# OS generated files
+.DS_Store # macOS
+Thumbs.db # Windows
+
+# Application specific
+test.db
+log.txt
+.env
+Pipfile.lock
